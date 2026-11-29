@@ -4,7 +4,7 @@
     "name": "gtasks MCP",
     "summary": "Lets Dan's Claude Code sessions read and update his Google Tasks.",
     "tags": ["personal", "noncommercial", "open-source"],
-    "google_project": "familydesk-emailfetcher-v3 (dan-dillinger-shared-apps)",
+    "google_project": "familydesk-emailfetcher-v3 (dan-dillinger-tools)",
     "scopes": ["https://www.googleapis.com/auth/tasks"],
     "listed": true
   },
