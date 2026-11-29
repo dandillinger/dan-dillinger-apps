@@ -1,0 +1,40 @@
+[
+  {
+    "slug": "gtasks",
+    "name": "gtasks MCP",
+    "summary": "Lets Dan's Claude Code sessions read and update his Google Tasks.",
+    "tags": ["personal", "noncommercial", "open-source"],
+    "google_project": "familydesk-emailfetcher-v3 (dan-dillinger-apps)",
+    "scopes": ["https://www.googleapis.com/auth/tasks"],
+    "listed": true
+  },
+  {
+    "slug": "phaseplan",
+    "name": "Phaseplan",
+    "summary": "Puts Dan's planned workouts on his Google Calendar and keeps them current.",
+    "tags": ["personal", "noncommercial"],
+    "google_project": "phaseplan-calendaring (phaseplan)",
+    "scopes": ["https://www.googleapis.com/auth/calendar.events"],
+    "listed": true
+  },
+  {
+    "slug": "notetoself",
+    "name": "notetoself",
+    "summary": "Files the notes Dan emails himself into his project folders.",
+    "tags": ["personal", "noncommercial"],
+    "google_project": "dan-dillinger-notetoself",
+    "scopes": [],
+    "listed": false,
+    "note": "On hold (projects:US-385). Page written when it resumes."
+  },
+  {
+    "slug": "householdai",
+    "name": "householdai",
+    "summary": "Sorts Dan's household email: receipts, packages, promotions and the like.",
+    "tags": ["personal", "noncommercial"],
+    "google_project": "dan-dillinger-householdai",
+    "scopes": [],
+    "listed": false,
+    "note": "On hold until the new machine (householdai Marathon 4). Page written when it resumes."
+  }
+]

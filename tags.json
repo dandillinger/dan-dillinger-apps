@@ -1,0 +1,17 @@
+[
+  {
+    "slug": "personal",
+    "label": "Personal",
+    "definition": "A personal app is built for and used by one person, its owner, Dan Dillinger, on his own computers with his own accounts. It is not offered to the public, has no sign-up and no other users."
+  },
+  {
+    "slug": "noncommercial",
+    "label": "Noncommercial",
+    "definition": "A noncommercial app is not sold, has no paid tier, shows no advertising, and does not sell or share anyone's data."
+  },
+  {
+    "slug": "open-source",
+    "label": "Open source",
+    "definition": "An open-source app's source code is public on GitHub, linked from its page, under the license named there."
+  }
+]
