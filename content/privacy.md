@@ -1,6 +1,6 @@
 # Privacy policy
 
-**Effective November 29, 2026.** This policy covers the apps listed at apps.dandillinger.com: gtasks MCP and Phaseplan.
+**Effective December 9, 2026.** This policy covers the app listed at apps.dandillinger.com: Phaseplan.
 
 ## Who we are
 
@@ -10,16 +10,15 @@ These apps are built by Doug Fir Ventures LLC for the personal use of its owner,
 
 | App | Google data | Permission | What it does with it |
 |---|---|---|---|
-| gtasks MCP | Google Tasks | `tasks` | Lists, searches, creates, updates, completes and occasionally deletes Dan's tasks, at his request |
 | Phaseplan | Google Calendar events | `calendar.events` | Creates, updates and cancels the workout events it made, and finds them by a "phaseplan" marker |
 
 Each app asks Google only for the permission in its row, and uses the data only for what its page describes.
 
 ## Where the data is kept
 
-- **Sign-in tokens** stay on Dan's computer: in a file for gtasks MCP, in the macOS Keychain for Phaseplan.
+- **Sign-in tokens** stay on Dan's computer, in the macOS Keychain.
 - **Phaseplan** records the ID of each event it creates, with the workout, in its private code repository.
-- **Claude Code sessions:** both apps are used from Dan's own Claude Code sessions. Task or event text read in a session passes through Claude (Anthropic) as part of that session, under Anthropic's terms. Dan's Claude account does not allow his conversations to be used to train AI models. Records of these sessions, which may include that text, are kept on Dan's own computers and in his personal cloud storage.
+- **Claude Code sessions:** the app is used from Dan's own Claude Code sessions. Event text read in a session passes through Claude (Anthropic) as part of that session, under Anthropic's terms. Dan's Claude account does not allow his conversations to be used to train AI models. Records of these sessions, which may include that text, are kept on Dan's own computers and in his personal cloud storage.
 - Doug Fir Ventures LLC runs no server for these apps, and keeps no other copy of Google data.
 
 ## Sharing

@@ -6,7 +6,7 @@
     "tags": ["personal", "noncommercial", "open-source"],
     "google_project": "familydesk-emailfetcher-v3 (dan-dillinger-tools)",
     "scopes": ["https://www.googleapis.com/auth/tasks"],
-    "listed": true
+    "listed": false
   },
   {
     "slug": "phaseplan",
