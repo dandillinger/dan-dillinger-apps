@@ -37,11 +37,9 @@
     "scopes": [
       "https://www.googleapis.com/auth/gmail.readonly",
       "https://www.googleapis.com/auth/gmail.labels",
-      "https://www.googleapis.com/auth/gmail.modify",
-      "https://www.googleapis.com/auth/drive.file",
-      "https://www.googleapis.com/auth/spreadsheets"
+      "https://www.googleapis.com/auth/gmail.modify"
     ],
     "listed": false,
-    "note": "Page written 2026-12-25 (projects US-262). Listed once projects:US-385 gives it its own client on the Mac mini (householdai Marathon 4)."
+    "note": "Page written 2026-12-25 (projects US-262). Written for the Gmail-only bots (Drive and Sheets scopes removed in householdai emailbots US-314). Listed once projects:US-385 gives it its own client on the Mac mini (householdai Marathon 4)."
   }
 ]
