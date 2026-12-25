@@ -3,6 +3,9 @@
 {
   "name": "dan-dillinger-apps",
   "compatibility_date": "2026-12-25",
+  // One public address: apps.dandillinger.com (custom domain, set in the dashboard). No workers.dev or preview URLs.
+  "workers_dev": false,
+  "preview_urls": false,
   "assets": {
     "directory": "./site",
     "html_handling": "auto-trailing-slash"
