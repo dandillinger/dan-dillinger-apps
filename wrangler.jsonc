@@ -1,0 +1,10 @@
+// Cloudflare Workers static assets: serve the built site/ folder as is (projects US-266).
+// No Worker script and no build: scripts/build.py output is committed.
+{
+  "name": "dan-dillinger-apps",
+  "compatibility_date": "2026-12-25",
+  "assets": {
+    "directory": "./site",
+    "html_handling": "auto-trailing-slash"
+  }
+}
