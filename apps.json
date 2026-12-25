@@ -26,7 +26,7 @@
     "google_project": "dan-dillinger-notetoself",
     "scopes": [],
     "listed": false,
-    "note": "On hold (projects:US-385). Page written when it resumes."
+    "note": "To be rebuilt from scratch (Dan, 2026-12-25). Page written for the new version."
   },
   {
     "slug": "householdai",
@@ -34,8 +34,14 @@
     "summary": "Sorts Dan's household email: receipts, packages, promotions and the like.",
     "tags": ["personal", "noncommercial"],
     "google_project": "dan-dillinger-householdai",
-    "scopes": [],
+    "scopes": [
+      "https://www.googleapis.com/auth/gmail.readonly",
+      "https://www.googleapis.com/auth/gmail.labels",
+      "https://www.googleapis.com/auth/gmail.modify",
+      "https://www.googleapis.com/auth/drive.file",
+      "https://www.googleapis.com/auth/spreadsheets"
+    ],
     "listed": false,
-    "note": "On hold until the new machine (householdai Marathon 4). Page written when it resumes."
+    "note": "Page written 2026-12-25 (projects US-262). Listed once projects:US-385 gives it its own client on the Mac mini (householdai Marathon 4)."
   }
 ]
