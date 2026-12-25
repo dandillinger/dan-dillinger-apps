@@ -30,7 +30,7 @@
   },
   {
     "slug": "householdai",
-    "name": "householdai",
+    "name": "householdai email bots",
     "summary": "Sorts Dan's household email: receipts, packages, promotions and the like.",
     "tags": ["personal", "noncommercial"],
     "google_project": "dan-dillinger-householdai",
