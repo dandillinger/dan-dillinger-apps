@@ -1,0 +1,196 @@
+/* apps.dandillinger.com
+   Design B, "Clean glass": tokens, type and layout copied from
+   dan-dillinger-site/docs/design/DESIGN.md (approved 2026-11-02), not linked
+   across repos (projects US-265). A token change there is copied here as one
+   story; the URLs never change. */
+
+:root {
+  /* color (DESIGN.md §1) */
+  --ground:      #0c0d0d;
+  --text:        #f5f5f2;
+  --text-2:      rgba(245,245,242,.82);
+  --text-3:      rgba(245,245,242,.72);
+  --glass:       rgba(18,20,20,.42);
+  --glass-hover: rgba(28,30,30,.60);
+  --glass-form:  rgba(18,20,20,.55);
+  --hairline:    rgba(255,255,255,.14);
+  --hairline-hi: rgba(255,255,255,.28);
+  --field:       rgba(255,255,255,.06);
+  --button:      #f5f5f2;
+  --accent-neutral: #d8d8d2;
+
+  --blur: blur(22px) saturate(1.2);
+  --r-tile: 16px;  --r-field: 10px;  --r-pill: 999px;
+  --s-1: 8px; --s-2: 12px; --s-3: 16px; --s-4: 22px; --s-5: 32px; --s-6: 48px; --s-7: 64px;
+  --hover: .2s;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { background: var(--ground); }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--ground);
+  color: var(--text);
+  font: 400 17px/1.6 "Geist", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Photo layer (DESIGN.md §4): one photo, no rotation */
+.photo, .overlay { position: fixed; inset: 0; z-index: -2; }
+.photo {
+  background: var(--ground) url("assets/photos/middle-fork-1600.webp") center / cover no-repeat;
+  filter: brightness(.62) saturate(.95);
+}
+@media (max-width: 640px) {
+  .photo { background-image: url("assets/photos/middle-fork-1280.webp"); }
+}
+.overlay {
+  z-index: -1;
+  background:
+    radial-gradient(ellipse at center, rgba(12,13,13,.5) 0%, rgba(12,13,13,0) 75%),
+    linear-gradient(to bottom, rgba(12,13,13,.55), rgba(12,13,13,0) 22%, rgba(12,13,13,0) 78%, rgba(12,13,13,.6));
+}
+
+a { color: var(--text); text-decoration-color: var(--hairline-hi); text-underline-offset: 3px; }
+a:hover { text-decoration-color: var(--text); }
+:focus-visible { outline: 2px solid rgba(255,255,255,.75); outline-offset: 3px; border-radius: 4px; }
+
+.skip {
+  position: absolute; left: var(--s-3); top: -60px;
+  padding: var(--s-2) var(--s-3); background: var(--button); color: #111312;
+  border-radius: var(--r-pill); font-weight: 500; text-decoration: none;
+}
+.skip:focus { top: var(--s-3); }
+
+/* Header (DESIGN.md §3) */
+.site-header {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--s-3);
+  padding: 24px 32px;
+}
+.site-name {
+  font-size: 15px; font-weight: 500; text-decoration: none;
+  min-height: 44px; display: inline-flex; align-items: center;
+}
+.pill {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--s-4);
+  border-radius: var(--r-pill); background: var(--glass); border: 1px solid var(--hairline);
+  -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur);
+  font-size: 14px; font-weight: 500; text-decoration: none;
+  transition: background var(--hover), border-color var(--hover);
+}
+.pill:hover { background: var(--glass-hover); border-color: var(--hairline-hi); }
+
+/* Column */
+.column {
+  flex: 1;
+  width: 100%; max-width: 760px; margin: 0 auto;
+  padding: var(--s-7) 20px var(--s-6);
+}
+
+h1 {
+  margin: 0 0 var(--s-4);
+  font-size: 60px; line-height: 1; font-weight: 600; letter-spacing: -0.035em;
+}
+h1.page-title { font-size: 44px; line-height: 1.05; letter-spacing: -0.03em; }
+h2 {
+  margin: var(--s-6) 0 var(--s-2);
+  font-size: 22px; line-height: 1.2; font-weight: 500; letter-spacing: -0.02em;
+}
+p { margin: 0 0 var(--s-3); }
+.column > p, .lede { color: var(--text-2); font-weight: 300; max-width: 48ch; }
+.empty { color: var(--text-3); }
+
+code {
+  font: 500 .88em ui-monospace, "SF Mono", Menlo, monospace;
+  padding: 1px 6px; border-radius: 6px; background: var(--field);
+  overflow-wrap: anywhere;
+}
+
+/* Chips (DESIGN.md §5 profile chips) */
+.chips { display: flex; flex-wrap: wrap; gap: var(--s-1); margin: var(--s-5) 0 var(--s-4); }
+.chip {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--s-3);
+  border-radius: var(--r-pill); background: var(--glass); border: 1px solid var(--hairline);
+  -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur);
+  font-size: 14px; font-weight: 500; text-decoration: none; white-space: nowrap;
+  transition: background var(--hover), border-color var(--hover);
+}
+.chip:hover { background: var(--glass-hover); border-color: var(--hairline-hi); }
+.chip[aria-current="page"] { background: var(--button); color: #111312; border-color: var(--button); }
+
+/* Tiles (DESIGN.md §5) */
+.tiles {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-2);
+}
+.tiles.odd > li:last-child { grid-column: 1 / -1; }
+.tile {
+  position: relative; display: flex; flex-direction: column; gap: 6px; height: 100%;
+  padding: var(--s-4); border-radius: var(--r-tile);
+  background: var(--glass); border: 1px solid var(--hairline);
+  -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur);
+  text-decoration: none;
+  transition: transform var(--hover), background var(--hover), border-color var(--hover);
+}
+.tile:hover { transform: translateY(-2px); background: var(--glass-hover); border-color: var(--hairline-hi); }
+.tile-label {
+  display: flex; align-items: center; gap: var(--s-1);
+  font-size: 12px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: var(--text-2);
+}
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent-neutral); flex: none; }
+.tile-title { font-size: 22px; line-height: 1.2; font-weight: 500; letter-spacing: -0.02em; padding-right: var(--s-5); }
+.tile-line { font-size: 15px; line-height: 1.5; font-weight: 300; color: var(--text-2); }
+.arrow { position: absolute; top: var(--s-4); right: var(--s-4); color: var(--text-2); }
+
+/* Long text: a denser glass panel, for contrast over the photo */
+.prose {
+  padding: var(--s-5); border-radius: var(--r-tile);
+  background: var(--glass-form); border: 1px solid var(--hairline);
+  -webkit-backdrop-filter: blur(24px) saturate(1.2); backdrop-filter: blur(24px) saturate(1.2);
+}
+.prose > p, .prose li { color: var(--text-2); font-weight: 300; }
+.prose strong { color: var(--text); font-weight: 500; }
+.prose ul, .prose ol { margin: 0 0 var(--s-3); padding-left: 1.2em; }
+.prose li { margin-bottom: var(--s-1); }
+.prose h2:first-of-type { margin-top: var(--s-5); }
+
+.tags ul { list-style: none; margin: var(--s-4) 0; padding: 0; display: grid; gap: var(--s-2); }
+.tags li { display: grid; grid-template-columns: auto 1fr; gap: var(--s-3); align-items: start; margin: 0; }
+.tags p { margin: 10px 0 0; font-size: 15px; line-height: 1.5; color: var(--text-2); }
+
+.table-wrap { overflow-x: auto; margin: 0 0 var(--s-3); }
+table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.45; }
+th, td { text-align: left; vertical-align: top; padding: var(--s-2) var(--s-2) var(--s-2) 0; border-bottom: 1px solid var(--hairline); }
+th { font-weight: 500; color: var(--text); }
+td { font-weight: 300; color: var(--text-2); }
+
+/* Footer */
+.site-footer {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--s-2) var(--s-4);
+  padding: var(--s-4) 32px; font-size: 13px; color: var(--text-2);
+}
+.site-footer nav a, .caption a {
+  display: inline-flex; align-items: center; min-height: 44px; color: var(--text-2);
+}
+.caption { margin: 0; display: flex; align-items: center; gap: 4px; }
+
+/* Phones (DESIGN.md §3) */
+@media (max-width: 640px) {
+  .site-header { padding: var(--s-3) 20px; }
+  .column { padding-top: var(--s-5); }
+  h1 { font-size: 44px; }
+  h1.page-title { font-size: 36px; }
+  .tiles { grid-template-columns: 1fr; }
+  .prose { padding: var(--s-4); }
+  .tags li { grid-template-columns: 1fr; gap: 0; }
+  .site-footer { padding: var(--s-4) 20px; flex-direction: column; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}

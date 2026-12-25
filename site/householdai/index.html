@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>householdai · Dan Dillinger&#x27;s apps</title>
+<meta name="description" content="Sorts Dan&#x27;s household email: receipts, packages, promotions and the like.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="photo" aria-hidden="true"></div>
+<div class="overlay" aria-hidden="true"></div>
+<header class="site-header">
+  <a class="site-name" href="../">Dan Dillinger's apps</a>
+  <a class="pill" href="mailto:apps@dandillinger.com">Contact</a>
+</header>
+<main id="main" class="column">
+<article class="prose"><h1 class="page-title">householdai email bots</h1>
+<section class="tags" aria-label="Tags"><ul><li><a class="chip" href="../tag/personal/">Personal</a><p>A personal app is built for and used by one person, its owner, Dan Dillinger, on his own computers with his own accounts. It is not offered to the public, has no sign-up and no other users.</p></li><li><a class="chip" href="../tag/noncommercial/">Noncommercial</a><p>A noncommercial app is not sold, has no paid tier, shows no advertising, and does not sell or share anyone&#x27;s data.</p></li></ul></section>
+<p>Built by Doug Fir Ventures LLC for the personal use of its owner, Dan Dillinger. Not available to the public.</p>
+<h2>What it is</h2>
+<p>The householdai email bots are scripts on Dan's computer that sort his household email once a night: receipts, promotions, package tracking, tickets, loyalty offers, unwanted mailing lists and old inbox mail.</p>
+<h2>What it is used for</h2>
+<ul><li><strong>Receipts:</strong> recording each purchase, with its tax category, for Dan's records</li><li><strong>Packages:</strong> tracking deliveries from the carrier emails</li><li><strong>Promotions, tickets and loyalty offers:</strong> keeping a list of current deals, events and rewards</li><li><strong>Unwanted mail:</strong> unsubscribing from senders Dan has blocked, using the unsubscribe link the sender puts in its own email</li><li><strong>Inbox upkeep:</strong> labeling and archiving the mail the bots have handled, and archiving stale mail from senders Dan has chosen</li><li><strong>A summary:</strong> keeping these lists as spreadsheets in Dan's OneDrive, so he can read them anywhere</li></ul>
+<h2>The Google data it uses</h2>
+<ul><li><strong>Gmail messages</strong> (permission: <code>gmail.readonly</code>): it reads the messages that look like receipts, deliveries, promotions and the like.</li><li><strong>Gmail labels</strong> (permission: <code>gmail.labels</code>): it creates the bots' own labels.</li><li><strong>Gmail changes</strong> (permission: <code>gmail.modify</code>): it labels, archives and marks as read the messages it has handled, and marks blocked senders' mail as spam. It never sends or deletes mail.</li></ul>
+<p>It uses no other Google data.</p>
+<h2>Where the data goes</h2>
+<ul><li>The scripts run only on Dan's computer. What they find is kept in a database on that computer and in the bots' spreadsheets in Dan's own OneDrive (Microsoft).</li><li>To read each message, the bots send its text to Claude (Anthropic) through Anthropic's API, which pulls out the details: store, amount, tracking number, expiry date. Under Anthropic's commercial terms, this text is not used to train AI models.</li><li>Unsubscribing sends a request to the address the sender gave in its own email. Nothing else is sent to the sender.</li><li>Its sign-in is kept on Dan's computer, in storage only his account can read.</li><li>Nothing is sold, shared with anyone else, or used for advertising.</li></ul>
+<h2>Stopping it</h2>
+<p>Remove its access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p></article>
+</main>
+<footer class="site-footer">
+  <nav aria-label="Site">
+    <a href="../">All apps</a> <span aria-hidden="true">·</span>
+    <a href="../privacy/">Privacy policy</a> <span aria-hidden="true">·</span>
+    <a href="../terms/">Terms</a> <span aria-hidden="true">·</span>
+    <a href="mailto:apps@dandillinger.com">apps@dandillinger.com</a>
+  </nav>
+  <p class="caption">Photo: <a href="https://www.wta.org/go-hiking/hikes/middle-fork-snoqualmie-upstream">Middle Fork Snoqualmie River, Mt. Baker–Snoqualmie National Forest, winter</a></p>
+</footer>
+</body>
+</html>
