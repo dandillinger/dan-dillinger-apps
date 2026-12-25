@@ -4,7 +4,7 @@
 
 ## Who we are
 
-These apps are built by Doug Fir Ventures LLC for the personal use of its owner, Dan Dillinger. Each is a personal app: used by one person, Dan, on his own computers with his own Google account. They are not offered to the public, have no sign-up and no other users. Contact: [CONTACT EMAIL].
+These apps are built by Doug Fir Ventures LLC for the personal use of its owner, Dan Dillinger. Each is a personal app: used by one person, Dan, on his own computers with his own Google account. They are not offered to the public, have no sign-up and no other users. Contact: apps@dandillinger.com.
 
 ## The Google data the apps use
 
@@ -31,7 +31,7 @@ The apps' use and transfer of information received from Google APIs adheres to t
 
 ## Stopping access and deleting data
 
-Access can be removed at any time at [myaccount.google.com/permissions](https://myaccount.google.com/permissions), which ends each app's use of Google data. Removing an app's sign-in token from Dan's computer deletes the only credential it holds. To ask about or request deletion of any data, write to [CONTACT EMAIL].
+Access can be removed at any time at [myaccount.google.com/permissions](https://myaccount.google.com/permissions), which ends each app's use of Google data. Removing an app's sign-in token from Dan's computer deletes the only credential it holds. To ask about or request deletion of any data, write to apps@dandillinger.com.
 
 ## Changes
 

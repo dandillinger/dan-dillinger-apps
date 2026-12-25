@@ -8,6 +8,6 @@
 4. **Google data.** How the apps use Google data is described in the [privacy policy](/privacy/).
 5. **Changes.** Changes to these terms are posted on this page with a new effective date.
 
-Contact: [CONTACT EMAIL].
+Contact: apps@dandillinger.com.
 
 [Privacy policy](/privacy/) · [All apps](/)

@@ -8,4 +8,4 @@ Built by Doug Fir Ventures LLC for the personal use of its owner, Dan Dillinger.
 
 <!-- The app list is generated from apps.json (listed apps only). -->
 
-[Privacy policy](/privacy/) · [Terms](/terms/) · Contact: [CONTACT EMAIL]
+[Privacy policy](/privacy/) · [Terms](/terms/) · Contact: apps@dandillinger.com
