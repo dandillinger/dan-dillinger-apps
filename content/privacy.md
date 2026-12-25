@@ -1,6 +1,6 @@
 # Privacy policy
 
-**Effective [date of Dan's OK].** This policy covers the apps at apps.dandillinger.com: Phaseplan and the householdai email bots.
+**Effective December 25, 2026.** This policy covers the apps at apps.dandillinger.com: Phaseplan and the householdai email bots.
 
 ## Who we are
 
@@ -29,7 +29,7 @@ Each app asks Google only for the permissions in its rows, and uses the data onl
 
 ## Sharing
 
-Google data is not sold, not shared with anyone else, not used for advertising, and not used to train general-purpose AI models.
+Google data is not sold, not shared with anyone beyond the services named above, not used for advertising, and not used to train general-purpose AI models.
 
 ## Limited Use
 
