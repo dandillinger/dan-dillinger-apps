@@ -103,7 +103,6 @@ h2 {
 }
 p { margin: 0 0 var(--s-3); }
 .column > p, .lede { color: var(--text-2); font-weight: 300; max-width: 48ch; }
-.empty { color: var(--text-3); }
 
 code {
   font: 500 .88em ui-monospace, "SF Mono", Menlo, monospace;

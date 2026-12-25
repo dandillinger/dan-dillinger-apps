@@ -191,7 +191,7 @@ def chips(tags, depth, current=None):
 
 def tiles(apps, tags_by, depth):
     if not apps:
-        return '<p class="empty">No listed apps carry this tag yet.</p>'
+        return ''
     up = '../' * depth
     out = []
     for a in apps:
@@ -247,6 +247,9 @@ def build():
             errors.append('%s: listed but has no content/apps/%s.md' % (a['slug'], a['slug']))
     if errors:
         return errors
+
+    # A tag shows (chip and page) only while a listed app carries it; tags.json keeps the rest.
+    tags = [t for t in tags if any(t['slug'] in a['tags'] for a in listed)]
 
     if os.path.isdir(SITE):
         shutil.rmtree(SITE)
@@ -348,6 +351,11 @@ def check():
                 if not os.path.exists(target):
                     errors.append('%s: broken link %s' % (os.path.relpath(path, SITE), href))
     listed = [a for a in apps if a.get('listed')]
+    used = [t for t in tags if any(t['slug'] in a['tags'] for a in listed)]
+    for t in tags:
+        if (t in used) != os.path.exists(os.path.join(SITE, 'tag', t['slug'], 'index.html')):
+            errors.append('tag %s: page should %sexist' % (t['slug'], '' if t in used else 'not '))
+    tags = used
     with open(os.path.join(SITE, 'index.html')) as f:
         n = f.read().count('class="tile"')
     if n != len(listed):
