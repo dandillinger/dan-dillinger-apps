@@ -6,7 +6,8 @@
     "tags": ["personal", "noncommercial", "open-source"],
     "google_project": "familydesk-emailfetcher-v3 (dan-dillinger-tools)",
     "scopes": ["https://www.googleapis.com/auth/tasks"],
-    "listed": false
+    "listed": false,
+    "note": "Retired 2026-12-09 (projects US-401); page removed 2026-12-25."
   },
   {
     "slug": "phaseplan",
