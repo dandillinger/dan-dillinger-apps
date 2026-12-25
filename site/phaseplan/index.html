@@ -29,6 +29,9 @@
 <h2>The Google data it uses</h2>
 <ul><li><strong>Google Calendar events</strong> (permission: <code>calendar.events</code>): it creates, updates and cancels the workout events it made, and finds them again by a "phaseplan" marker in each event. It does not change any other event.</li></ul>
 <p>It uses no other Google data.</p>
+<h2>Other services it works with</h2>
+<ul><li><strong>Garmin Connect:</strong> it puts the same planned workouts on Dan's Garmin calendar, so his watch offers them, and reads that calendar back to check that the two match.</li><li><strong>intervals.icu:</strong> it reads Dan's completed activities and wellness data to track his training and plan the next workouts.</li></ul>
+<p>No Google Calendar data is sent to either service. Both get the workouts from Phaseplan's own plan; the check that the calendars match runs on Dan's computer.</p>
 <h2>Where the data goes</h2>
 <ul><li>The scripts run only on Dan's computer, when he runs them or asks for them in his own Claude Code sessions. Event details read in a session pass through Claude (Anthropic) as part of that session; Dan's Claude account does not allow his conversations to be used to train AI models.</li><li>Its sign-in is kept in the macOS Keychain on Dan's computer. The ID of each event it creates is recorded with the workout in Phaseplan's private code repository.</li><li>Nothing is sold, shared with anyone else, or used for advertising.</li></ul>
 <h2>Stopping it</h2>

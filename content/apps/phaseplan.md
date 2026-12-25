@@ -23,6 +23,13 @@ Phaseplan is Dan's training planner: command-line scripts on his computer that p
 
 It uses no other Google data.
 
+## Other services it works with
+
+- **Garmin Connect:** it puts the same planned workouts on Dan's Garmin calendar, so his watch offers them, and reads that calendar back to check that the two match.
+- **intervals.icu:** it reads Dan's completed activities and wellness data to track his training and plan the next workouts.
+
+No Google Calendar data is sent to either service. Both get the workouts from Phaseplan's own plan; the check that the calendars match runs on Dan's computer.
+
 ## Where the data goes
 
 - The scripts run only on Dan's computer, when he runs them or asks for them in his own Claude Code sessions. Event details read in a session pass through Claude (Anthropic) as part of that session; Dan's Claude account does not allow his conversations to be used to train AI models.
