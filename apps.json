@@ -14,7 +14,7 @@
     "name": "Phaseplan",
     "summary": "Puts Dan's planned workouts on his Google Calendar and keeps them current.",
     "tags": ["personal", "noncommercial"],
-    "google_project": "phaseplan-calendaring (phaseplan)",
+    "google_project": "grand-lamp-518913-f4 (Personal mode)",
     "scopes": ["https://www.googleapis.com/auth/calendar.events"],
     "listed": true
   },
@@ -23,7 +23,7 @@
     "name": "notetoself",
     "summary": "Files the notes Dan emails himself into his project folders.",
     "tags": ["personal", "noncommercial"],
-    "google_project": "dan-dillinger-notetoself",
+    "google_project": "none yet (rebuild)",
     "scopes": [],
     "listed": false,
     "note": "To be rebuilt from scratch (Dan, 2026-12-25). Page written for the new version."
@@ -33,7 +33,7 @@
     "name": "householdai email bots",
     "summary": "Sorts Dan's household email: receipts, packages, promotions and the like.",
     "tags": ["personal", "noncommercial"],
-    "google_project": "dan-dillinger-householdai",
+    "google_project": "none yet (Personal mode project in householdai US-010)",
     "scopes": [
       "https://www.googleapis.com/auth/gmail.readonly",
       "https://www.googleapis.com/auth/gmail.labels",
