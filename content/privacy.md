@@ -1,6 +1,6 @@
 # Privacy policy
 
-**Effective December 25, 2026.** This policy covers the apps at apps.dandillinger.com: Phaseplan and the householdai email bots.
+**Effective December 26, 2026.** This policy covers the apps at apps.dandillinger.com: Phaseplan and the householdai email bots.
 
 ## Who we are
 
@@ -20,16 +20,18 @@ Each app asks Google only for the permissions in its rows, and uses the data onl
 ## Where the data is kept
 
 - **Sign-in tokens** stay on Dan's computer, in storage only his account can read.
-- **Phaseplan** records the ID of each event it creates, with the workout, in its private code repository.
+- **Phaseplan** records the ID of each event it creates, with the workout, in its private code repository on GitHub.
 - **The householdai email bots** keep what they find (store, amount, tracking number, expiry date and the like) in a database on Dan's computer and in their own spreadsheets in Dan's OneDrive (Microsoft).
-- **Claude through Anthropic's API:** the email bots send each message's text to Anthropic's API to pull out those details. Under Anthropic's commercial terms, this text is not used to train AI models.
-- **Claude Code sessions:** Phaseplan is used from Dan's own Claude Code sessions. Event text read in a session passes through Claude (Anthropic) as part of that session, under Anthropic's terms. Dan's Claude account does not allow his conversations to be used to train AI models. Records of these sessions, which may include that text, are kept on Dan's own computers and in his personal cloud storage.
+- **Claude through Anthropic's API:** the email bots send each message's text to Anthropic's API to pull out those details. Anthropic deletes API inputs and outputs within 30 days, except content flagged for misuse, and does not use them to train AI models.
+- **Claude Code sessions:** Phaseplan is used from Dan's own Claude Code sessions. Event text read in a session passes through Claude (Anthropic) as part of that session, under Anthropic's terms. Dan's Claude account has model training turned off, so Anthropic keeps session text for 30 days and does not use it for training. Records of these sessions, which may include that text, are kept on Dan's own computers and in his personal cloud storage.
 - **Unsubscribing:** the email bots send an unsubscribe request to the address a sender gave in its own email, and nothing else.
 - Doug Fir Ventures LLC runs no server for these apps, and keeps no other copy of Google data.
 
 ## Sharing
 
-Google data is not sold, not shared with anyone beyond the services named above, not used for advertising, and not used to train general-purpose AI models.
+Google data is not sold, not shared with anyone beyond the services named above, and not used for advertising.
+
+The apps do not use or retain user data obtained through Google Workspace APIs to develop, improve, or train generalized or non-personalized AI and/or ML models.
 
 ## Limited Use
 
